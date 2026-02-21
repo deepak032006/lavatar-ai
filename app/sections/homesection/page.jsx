@@ -19,12 +19,12 @@ const ExportSection = () => {
   return (
     <section className="w-full bg-white overflow-hidden">
       
-      <div className="w-full h-[70vh] md:h-[95vh] relative overflow-hidden bg-black">
+      <div className="w-full h-[70vh] md:h-[95vh] relative overflow-hidden ">
         <video className="w-full h-full object-cover" autoPlay loop muted playsInline>
           <source src="/video/hero.mp4" type="video/mp4" />
         </video>
 
-        <div className="absolute inset-0 bg-black/30"></div>
+        <div className="absolute inset-0 "></div>
 
         <div className="absolute inset-0 flex flex-col justify-center px-6 md:px-20 lg:px-32 z-10">
           <div className="max-w-4xl space-y-6">
@@ -100,6 +100,7 @@ const ExportSection = () => {
                   autoPlay
                   loop
                   muted
+                  preload='none'
                   playsInline
                 />
                 
